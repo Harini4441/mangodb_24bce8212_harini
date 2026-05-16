@@ -1,0 +1,35 @@
+create database university;
+use university;
+create table students (
+rollno int primary key,
+name varchar(100),
+fname varchar(50),
+lname varchar(50),
+email varchar(100),
+address varchar(255)
+);
+insert into students values (101, 'john doe', 'john', 'doe', 'john.doe@example.com', '123 elm street, cityville');
+insert into students values (102, 'jane smith', 'jane', 'smith', 'jane.smith@example.com', '456 oak avenue, townsburg');
+insert into students values (103, 'michael brown', 'michael', 'brown', 'michael.b@example.com', '789 pine road, villageton');
+insert into students values (104, 'emily davis', 'emily', 'davis', 'emily.davis@example.com', '321 maple drive, hamlet');
+insert into students values (105, 'william wilson', 'william', 'wilson', 'william.w@example.com', '654 cedar lane, borough');
+
+create table dept (
+deptno int,
+name varchar(50),
+faculty_name varchar(50)
+);
+insert into dept values (10, 'computer science', 'smith');
+insert into dept values (20, 'mathematics', 'jones');
+insert into dept values (30, 'physics', 'davis');
+
+create table faculty (
+deptno int,
+faculty_name varchar(50),
+id int,
+email varchar(100)
+);
+insert into faculty values (10, 'smith', 101, 'smith@univ.edu');
+insert into faculty values (20, 'jones', 102, 'jones@univ.edu');
+insert into faculty values (30, 'davis', 103, 'davis@univ.edu');
+insert into faculty values (10, 'miller', 104, 'miller@univ.edu');
